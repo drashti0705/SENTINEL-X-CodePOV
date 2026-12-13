@@ -1,0 +1,1 @@
+Firestore collections: devices keyed by deviceId; events and classifications keyed by eventId; commands keyed by commandId; settings/thresholds current policy; thresholds version history; auditLogs and simulationRuns auto IDs. Transactions protect event deduplication, sequence state and command locks. Direct client access denied.

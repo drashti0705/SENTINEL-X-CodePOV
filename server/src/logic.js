@@ -1,0 +1,2 @@
+export function classify(e,t){if(e.temperature>=t.criticalTemperature||(!e.irValue&&(e.metalDetected||e.moisture>=t.wetMoistureThreshold)))return ['Unknown','Critical temperature or contradictory presence','FAULT'];if(!e.irValue)return ['Unknown','No waste detected','OK'];return e.metalDetected?['Metal','Metal detected','OK']:e.moisture>=t.wetMoistureThreshold?['Wet','Moisture at or above threshold','OK']:['Dry','Moisture below threshold','OK'];}
+export function sequence(n,last){return n<=last?'OUT_OF_ORDER':n>last+1?'GAP':'ACCEPTED';}
